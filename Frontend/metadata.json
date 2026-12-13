@@ -1,0 +1,6 @@
+{
+  "name": "SITARU PURWOREJO — Sistem Informasi Zonasi RTRW & Perizinan",
+  "description": "Platform digital spasial interaktif RTRW Kabupaten Purworejo (Perda No. 10 Tahun 2021) dan verifikasi kesesuaian kegiatan pemanfaatan ruang (KKPR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

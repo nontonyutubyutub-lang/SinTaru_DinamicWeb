@@ -1,0 +1,18 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[110.00898156645252,-7.713101634617487,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Kegiatan Lokal (PKL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[110.05159076821502,-7.639692792584981,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.8713371151,-7.682415347862502,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[110.10138810879499,-7.66343032752502,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.93110719942001,-7.570526603645021,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.91458845835751,-7.719896871709977,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Kegiatan Lokal (PKL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.92221713434247,-7.752681900032485,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.804762700595,-7.658929853414975,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.95257403677499,-7.668213919422499,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.90596952999499,-7.8016145661425185,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.99434547299,-7.655083439750001,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.85640815863252,-7.721967958050016,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[110.07957063527249,-7.73441453992001,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.97199195399003,-7.7582255693275215,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.96594619257502,-7.824583553152479,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Lingkungan (PPL)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[109.9967317116575,-7.822738176067503,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Pusat Pelayanan Kawasan (PPK)"}}
+]}

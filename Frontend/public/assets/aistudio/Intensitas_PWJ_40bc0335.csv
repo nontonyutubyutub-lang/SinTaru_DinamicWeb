@@ -1,0 +1,26 @@
+RDTR KTA-PWJ;;;
+Sub Zona;KDB;KLB;KDH
+Perumahan Kepadatan Tinggi;80%;1.6;20%
+Perumahan Kepadatan Sedang;70%;1.4;20%
+Perumahan Kepadatan Rendah;70%;1.4;30%
+Campuran Intensitas Tinggi;70%;2.1;10%
+Campuran Intensitas Menengah/Sedang;70%;2.1;10%
+Perdagangan dan jasa skala kota;70%;2.8;10%
+Perdagangan dan jasa skala WP;70%;2.8;10%
+Perdagangan dan jasa skala SWP;70%;2.8;10%
+SPU Skala Kota;70%;4.2;10%
+SPU Skala Kecamatan;70%;2.8;10%
+SPU Skala Kelurahan;70%;2.8;10%
+Perkantoran;70%;4.2;10%
+Pergudangan;60%;2.4;10%
+Kawasan Peruntukan Industri;60%;3.6;10%
+Tanaman Pangan di luar LP2B;40%;0.4;30%
+Tanaman Pangan LP2B;TD;TD;TD
+Hortikultura;45%;0.45;30%
+Transportasi;70%;2.8;10%
+Pertahanan dan Keamanan;70%;2.8;10%
+Rimba Kota;10%;0.2;90%
+Taman Kota;20%;0.4;80%
+Taman Kecamatan;20%;0.4;80%
+Taman Kelurahan;20%;0.2;80%
+Pemakaman;20%;0.2;80%
